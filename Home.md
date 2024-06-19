@@ -1,5 +1,4 @@
-# Build do MkDocs
-
-Você pode baixar a build do site MkDocs clicando no link abaixo:
-
-[Download site.zip](https://github.com/rodrigocastrro/mkdocs/raw/main/site.zip)
+# Início
+## Bem vindo ao trabalho de documentação via máquina virtual usando MkDocs para a disciplina 
+![imagem_2024-06-19_184110017](https://github.com/rodrigocastrro/mkdocs/assets/95051352/0d37f043-16b7-495a-944e-34e5b979831c)
+de Administração de TI.
